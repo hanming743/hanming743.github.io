@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>F1TENTH Autonomous Racing | Hanming Zhang</title>
+  <link rel="stylesheet" href="haptics.css">
+</head>
+<body>
+  <main class="project">
+    <a class="back-link" href="../index.html">← Back to home</a>
+
+    <header class="project-header">
+      <p class="lab">Carnegie Mellon University</p>
+      <h1>F1TENTH Autonomous Racing</h1>
+    </header>
+
+    <section class="section">
+      <h2>Introduction</h2>
+      <p>
+        A small autonomous race car gives engineers a way to test how
+        sensing, localization, and control work together on real hardware.
+        Our goal was to make the F1TENTH car complete repeated laps
+        autonomously and identify what caused early runs to end.
+      </p>
+    </section>
+
+    <section class="section design">
+      <div>
+        <h2>Design</h2>
+        <p>
+          I integrated LiDAR, localization, path tracking, and vehicle control
+          using Python and ROS 2. I helped set up a workflow for developing in
+          a Docker-based simulator and deploying to the car’s Ubuntu
+          computer. During track testing, I investigated interruptions by
+          checking sensor data, communication between ROS 2 nodes, and
+          controller behavior.
+        </p>
+      </div>
+
+      <figure>
+        <div class="media-placeholder">F1TENTH vehicle photo</div>
+        <!-- Replace the placeholder with:
+        <img src="../images/f1tenth-car.png"
+             alt="F1TENTH autonomous race car">
+        -->
+        <figcaption>The F1TENTH vehicle used for track testing.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section">
+      <h2>Evaluation</h2>
+      <p>
+        We measured progress by counting how many laps the car could complete
+        autonomously in a single uninterrupted run. During track testing, that
+        count increased from <strong>about one to about five consecutive
+        laps</strong>.
+      </p>
+
+      <figure>
+        <div class="media-placeholder">Track test video or RViz screenshot</div>
+        <img src="../images/f1_2.png" alt="F1TENTH vehicle position and reference path in RViz">
+        <figcaption>Autonomous driving test on the F1TENTH course.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section">
+      <h2>Conclusion</h2>
+      <p>
+        The integrated system sustained autonomous operation for multiple
+        laps on the test course. Counting uninterrupted laps gave us a
+        practical way to evaluate the system as a whole during debugging.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
