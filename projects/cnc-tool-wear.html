@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CNC Tool Wear Monitoring | Hanming Zhang</title>
+  <link rel="stylesheet" href="haptics.css">
+</head>
+<body>
+  <main class="project">
+    <a class="back-link" href="../index.html">← Back to home</a>
+
+    <header class="project-header">
+      <p class="lab">Bajaj Research Group · University of Pittsburgh</p>
+      <h1>CNC Tool Wear Monitoring</h1>
+    </header>
+
+    <section class="section">
+      <h2>Introduction</h2>
+      <p>
+        Monitoring cutting tool wear can help manufacturers plan tool
+        replacement and avoid machining with a worn tool. Our research
+        examined whether vibration and acoustic signals recorded during
+        CNC milling could indicate wear measured under a microscope.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Methods</h2>
+      <p>
+        I helped develop the monitoring workflow and contributed to collecting,
+        processing, and visualizing sensor data. We used an NI data acquisition
+        system to record vibration and acoustic signals during machining.
+        I used MATLAB to compare the recordings with microscope measurements
+        of tool wear.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Results</h2>
+      <p>
+        The workflow produced paired records of machining signals and measured
+        wear. These records allowed us to examine how the sensor signals
+        changed as the cutting tool wore.
+      </p>
+
+      <figure>
+        <img src="../images/cnc-tool-wear-results.png"
+             alt="Machining sensor signals alongside a microscope image of cutting tool wear">
+        <figcaption>
+          Project workflow.
+        </figcaption>
+      </figure>
+
+    </section>
+
+    <section class="section">
+      <h2>Discussion</h2>
+      <p>
+        The paired measurements provide a basis for developing predictive
+        models. Testing a model on separate machining runs would show how
+        accurately the recorded signals can estimate tool wear.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
