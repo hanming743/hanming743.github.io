@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fingertip Haptic Device | Hanming Zhang</title>
+  <link rel="stylesheet" href="haptics.css">
+</head>
+<body>
+  <main class="project">
+    <a class="back-link" href="../index.html">← Back to home</a>
+
+    <header class="project-header">
+      <p class="lab">CMU SHRED Lab</p>
+      <h1>Fingertip Haptic Device</h1>
+    </header>
+
+    <section class="section">
+      <h2>Introduction</h2>
+      <p>
+        Fingertip cues could give users another way to receive directional
+        information when a screen is hard to see. To study whether people can
+        distinguish those cues, our lab needed a device that could deliver
+        repeatable stimuli and record participants’ responses. Our goal was to
+        build and validate a compact prototype for a human-subject study.
+      </p>
+    </section>
+
+    <section class="section design">
+      <div>
+        <h2>Design</h2>
+        <p>
+          I designed the mechanical layout in CAD and iterated on 3D-printed
+          prototypes to improve alignment, assembly, and access to components.
+          I integrated a DC motor, encoder, and electromagnet with a Teensy 4.0
+          controller and Python software. During bench testing, I investigated
+          startup friction, position oscillation, and sensor noise. I also
+          automated trial sequencing and data logging.
+        </p>
+      </div>
+
+      <figure>
+        <div class="media-placeholder">Prototype photo</div>
+        <!-- Replace the placeholder above with:
+        <img src="../images/haptics-prototype.jpg"
+             alt="Assembled fingertip haptic device prototype">
+        -->
+        <figcaption>Fingertip haptic device prototype.</figcaption>
+      </figure>
+    </section>
+
+    <section class="section">
+      <h2>Evaluation</h2>
+      <p>
+        The device operated over a ±30° range at 60–120°/s. After mechanical
+        and control revisions, steady-state position error dropped from
+        <strong>about 50 to 5 encoder counts</strong>.
+      </p>
+
+      <figure>
+        <div class="media-placeholder">Experimental results plot</div>
+        <!-- Replace the placeholder above with:
+        <img src="../images/haptics-results.png"
+             alt="Steady-state position error decreased from about 50 to 5 encoder counts after design revisions">
+        -->
+        <figcaption>
+          Steady-state position error before and after mechanical and control
+          revisions.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="section">
+      <h2>Conclusion</h2>
+      <p>
+        The prototype and automated workflow supported
+        <strong>1,440 trials with 12 participants</strong>, giving the lab
+        a way to deliver controlled stimuli and record responses across
+        repeated trials.
+      </p>
+    </section>
+  </main>
+</body>
+</html>
